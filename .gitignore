@@ -1,12 +1,36 @@
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.idea/
+.vscode/
+
+# Swift / SwiftPM
+.build/
+.swiftpm/
+Packages/
+Package.resolved
 
 # Xcode
 DerivedData/
 build/
+xcuserdata/
 *.xcworkspace/xcuserdata/
 *.xcodeproj/xcuserdata/
 *.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
 
 # Local app build artifacts
 ios/build/
 ios/build_output.log
+
+# Misc
+*.log
+*.tmp
