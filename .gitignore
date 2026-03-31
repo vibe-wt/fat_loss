@@ -1,0 +1,12 @@
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcuserstate
+
+# Local app build artifacts
+ios/build/
+ios/build_output.log

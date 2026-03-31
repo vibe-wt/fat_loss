@@ -1,0 +1,615 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0042E9B37EECBC033FCE4882 /* AIVoiceCallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E847A11454CE6ABE97B70ACE /* AIVoiceCallView.swift */; };
+		00549973571F8D15F001FD50 /* AudioInteractionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2BD96B2450B58B3BE3BDF0 /* AudioInteractionService.swift */; };
+		0755B637BA605668F41A2280 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C8F3162753929C5A3E60A58 /* HealthKitManager.swift */; };
+		11AFA4F657EF14A896F3C2B9 /* PredictionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF17B6348F62999226E3247E /* PredictionEngine.swift */; };
+		151680BF4526DAC01AEB66A8 /* WeightRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8B1539E2176530AE2E15B0 /* WeightRecord.swift */; };
+		215B9D142F9A31D689EF4767 /* MetabolicEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F63E7023F0579093B00FD686 /* MetabolicEngine.swift */; };
+		22F0F765679284623AE0DC40 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B453C6CA89CC4E81271FCF4F /* DashboardView.swift */; };
+		257669124ED1CA998A1CEE08 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 898F90C1E322CB3A992894E3 /* UserProfile.swift */; };
+		2B1AC1D8F5BDCBA685C9D315 /* ExerciseRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658124C439EA19EF195B54D1 /* ExerciseRecord.swift */; };
+		2CAC7F86D4DD3AFBD53B6BB6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 872A84A50329E36EFE3E9B56 /* Assets.xcassets */; };
+		3A609830F064FA2B425A2EE4 /* HealthDataView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC8008A5EF58B5CED5C9F3C /* HealthDataView.swift */; };
+		3D9DAD6C8D5EE30B0F5AFEB3 /* AICoachService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A3E6C52797464872337E50 /* AICoachService.swift */; };
+		4591A6971EDF382E8D3FF4BE /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6974BAC7B6C7E7C5171D43EC /* OnboardingView.swift */; };
+		4E5F11BFEBADD6C262E28238 /* ChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10611996CFBA04C4C52DBF6F /* ChatMessage.swift */; };
+		576F6DA7AAC7376C9BE04384 /* WeightListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB42C7DBBD86C3B84CFADADD /* WeightListView.swift */; };
+		57B2D813A1239F4986695880 /* AIVoiceStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F184CF8ECCC54130A86EE86 /* AIVoiceStyle.swift */; };
+		581230112A61E872F4E4E6CF /* WeightGoal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C08CAC8AE51BF2F5E5B392 /* WeightGoal.swift */; };
+		66D990142A4FC96273EFB7F5 /* HapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBEA985025CDDBB527044BE3 /* HapticManager.swift */; };
+		6B31AB0596BD95D9CEA904E7 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06F6BD4493E43EB062E4D1EF /* ProfileView.swift */; };
+		6F01E8321CBD889C937D8FAE /* FatLossApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4F648959D7871B8B80FB043 /* FatLossApp.swift */; };
+		7429B45CE1567181A4F49959 /* AddDietSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5424AC93BF06B4083B81BD0 /* AddDietSheet.swift */; };
+		758441F3EA98184046DAE895 /* DietRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60F367E92D302E615E6BA77 /* DietRecord.swift */; };
+		8C0D28DDCD6040ED05E9AA1E /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FEFD883DA96ACFBB6DEAD04 /* KeychainHelper.swift */; };
+		90A40EC7317EBE5802F9BC94 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC1628F5C64C8F84E506DCE1 /* Theme.swift */; };
+		94DA4F138063072D349B76EB /* FoodSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E231AAC4A158DB9A32C9BAB /* FoodSearchView.swift */; };
+		9A0CBCF131EBFA7DBCCA565D /* AddExerciseSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515353D8AD0A84FDA65EEAEB /* AddExerciseSheet.swift */; };
+		A307CADF0148ACBD48E660D5 /* ExerciseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F64CD681D7796B15BDD03775 /* ExerciseListView.swift */; };
+		AA53461FD6F22FE470ABCE77 /* AICoachView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C7E9299EB1BB1DF049FA3AF /* AICoachView.swift */; };
+		B14F27982741B9B3E46D83FE /* ReminderSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65F1FFF4B5BA1E1BABF370B /* ReminderSettingsView.swift */; };
+		C5660356B0A86A3A9D6390FD /* AddWeightSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2D767D0919D7285190C0298 /* AddWeightSheet.swift */; };
+		C5794F31C011D7618FC1755C /* GoalSettingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4E3B8B90A121B3CA3B8FAD /* GoalSettingView.swift */; };
+		D6E3BF340AB8ACDC2B7B8FBF /* DataExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 977F3972EEB1B82761B43BF5 /* DataExportView.swift */; };
+		D8AC59246F87E242FF721E2B /* PredictionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F2D1F474A1BBA564B517CE4 /* PredictionView.swift */; };
+		E3376DE46CB4E90CEC5ADC12 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440F1C5D764A8B606F8C9B9B /* MainTabView.swift */; };
+		EFC2F045738138102D231118 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025887EEB0C00F83DE2BE39C /* Extensions.swift */; };
+		F291A7A17AE2352B58A26DDE /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AD6A1E1EED4BB3B6B6207E8 /* SharedComponents.swift */; };
+		F66C43EE2CF586629D0EC36C /* FoodDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 448AA87BAC463DF8552676DA /* FoodDatabase.swift */; };
+		F99E92ACD1F4B389DFD33272 /* AIVoiceSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6322B664EF54104B2B10BD4 /* AIVoiceSettingsView.swift */; };
+		FD36FF52C093479E825C2914 /* ReminderManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA53CA6785D390A68B47BAD7 /* ReminderManager.swift */; };
+		FD5A1C03509C646F2A18AB57 /* DietListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 743B703C47045F33BE80D598 /* DietListView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		025887EEB0C00F83DE2BE39C /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		04C08CAC8AE51BF2F5E5B392 /* WeightGoal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightGoal.swift; sourceTree = "<group>"; };
+		06F6BD4493E43EB062E4D1EF /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		0C8F3162753929C5A3E60A58 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		0F184CF8ECCC54130A86EE86 /* AIVoiceStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIVoiceStyle.swift; sourceTree = "<group>"; };
+		10611996CFBA04C4C52DBF6F /* ChatMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatMessage.swift; sourceTree = "<group>"; };
+		2C7E9299EB1BB1DF049FA3AF /* AICoachView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICoachView.swift; sourceTree = "<group>"; };
+		440F1C5D764A8B606F8C9B9B /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		448AA87BAC463DF8552676DA /* FoodDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDatabase.swift; sourceTree = "<group>"; };
+		4E231AAC4A158DB9A32C9BAB /* FoodSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodSearchView.swift; sourceTree = "<group>"; };
+		515353D8AD0A84FDA65EEAEB /* AddExerciseSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddExerciseSheet.swift; sourceTree = "<group>"; };
+		658124C439EA19EF195B54D1 /* ExerciseRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseRecord.swift; sourceTree = "<group>"; };
+		6974BAC7B6C7E7C5171D43EC /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		6FEFD883DA96ACFBB6DEAD04 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		743B703C47045F33BE80D598 /* DietListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietListView.swift; sourceTree = "<group>"; };
+		7AD6A1E1EED4BB3B6B6207E8 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		7BC8008A5EF58B5CED5C9F3C /* HealthDataView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDataView.swift; sourceTree = "<group>"; };
+		7F2D1F474A1BBA564B517CE4 /* PredictionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PredictionView.swift; sourceTree = "<group>"; };
+		872A84A50329E36EFE3E9B56 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		898F90C1E322CB3A992894E3 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		8B4E3B8B90A121B3CA3B8FAD /* GoalSettingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalSettingView.swift; sourceTree = "<group>"; };
+		977F3972EEB1B82761B43BF5 /* DataExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataExportView.swift; sourceTree = "<group>"; };
+		9BFCBA2FC4CA1285B2CB7D34 /* FatLoss.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FatLoss.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C8B1539E2176530AE2E15B0 /* WeightRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightRecord.swift; sourceTree = "<group>"; };
+		AE2BD96B2450B58B3BE3BDF0 /* AudioInteractionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioInteractionService.swift; sourceTree = "<group>"; };
+		B0A3E6C52797464872337E50 /* AICoachService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICoachService.swift; sourceTree = "<group>"; };
+		B2D767D0919D7285190C0298 /* AddWeightSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWeightSheet.swift; sourceTree = "<group>"; };
+		B453C6CA89CC4E81271FCF4F /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		B7CA2DC124A0A93CE85DE845 /* FatLoss.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FatLoss.entitlements; sourceTree = "<group>"; };
+		C6322B664EF54104B2B10BD4 /* AIVoiceSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIVoiceSettingsView.swift; sourceTree = "<group>"; };
+		CB42C7DBBD86C3B84CFADADD /* WeightListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightListView.swift; sourceTree = "<group>"; };
+		D5424AC93BF06B4083B81BD0 /* AddDietSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDietSheet.swift; sourceTree = "<group>"; };
+		DC1628F5C64C8F84E506DCE1 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		E847A11454CE6ABE97B70ACE /* AIVoiceCallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIVoiceCallView.swift; sourceTree = "<group>"; };
+		F4F648959D7871B8B80FB043 /* FatLossApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FatLossApp.swift; sourceTree = "<group>"; };
+		F60F367E92D302E615E6BA77 /* DietRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DietRecord.swift; sourceTree = "<group>"; };
+		F63E7023F0579093B00FD686 /* MetabolicEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetabolicEngine.swift; sourceTree = "<group>"; };
+		F64CD681D7796B15BDD03775 /* ExerciseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseListView.swift; sourceTree = "<group>"; };
+		F65F1FFF4B5BA1E1BABF370B /* ReminderSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderSettingsView.swift; sourceTree = "<group>"; };
+		FA53CA6785D390A68B47BAD7 /* ReminderManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderManager.swift; sourceTree = "<group>"; };
+		FBEA985025CDDBB527044BE3 /* HapticManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticManager.swift; sourceTree = "<group>"; };
+		FF17B6348F62999226E3247E /* PredictionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PredictionEngine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0AE2C3EA49ED388A539E237F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B0A3E6C52797464872337E50 /* AICoachService.swift */,
+				AE2BD96B2450B58B3BE3BDF0 /* AudioInteractionService.swift */,
+				448AA87BAC463DF8552676DA /* FoodDatabase.swift */,
+				0C8F3162753929C5A3E60A58 /* HealthKitManager.swift */,
+				F63E7023F0579093B00FD686 /* MetabolicEngine.swift */,
+				FF17B6348F62999226E3247E /* PredictionEngine.swift */,
+				FA53CA6785D390A68B47BAD7 /* ReminderManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2723B66DBA708A8B55E259AD /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				977F3972EEB1B82761B43BF5 /* DataExportView.swift */,
+				F65F1FFF4B5BA1E1BABF370B /* ReminderSettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3643496F58406048B98463C7 /* Prediction */ = {
+			isa = PBXGroup;
+			children = (
+				7F2D1F474A1BBA564B517CE4 /* PredictionView.swift */,
+			);
+			path = Prediction;
+			sourceTree = "<group>";
+		};
+		3AD659CF3495A61EB084EEFD = {
+			isa = PBXGroup;
+			children = (
+				CEAFD4C703EE3A3FFA822932 /* FatLoss */,
+				E68903F6D4DB2345F17696FE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5EDB7DB8229D05015CF95A04 /* Goal */ = {
+			isa = PBXGroup;
+			children = (
+				8B4E3B8B90A121B3CA3B8FAD /* GoalSettingView.swift */,
+			);
+			path = Goal;
+			sourceTree = "<group>";
+		};
+		6B0FAB542866E37BCD7E8853 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				6974BAC7B6C7E7C5171D43EC /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		6D41BEB03987B26C4BC97B02 /* Coach */ = {
+			isa = PBXGroup;
+			children = (
+				2C7E9299EB1BB1DF049FA3AF /* AICoachView.swift */,
+				E847A11454CE6ABE97B70ACE /* AIVoiceCallView.swift */,
+				C6322B664EF54104B2B10BD4 /* AIVoiceSettingsView.swift */,
+			);
+			path = Coach;
+			sourceTree = "<group>";
+		};
+		927C84284137085AB06CD7A9 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				7AD6A1E1EED4BB3B6B6207E8 /* SharedComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		9A7F23707B8153D8FA4E10F1 /* Diet */ = {
+			isa = PBXGroup;
+			children = (
+				D5424AC93BF06B4083B81BD0 /* AddDietSheet.swift */,
+				743B703C47045F33BE80D598 /* DietListView.swift */,
+				4E231AAC4A158DB9A32C9BAB /* FoodSearchView.swift */,
+			);
+			path = Diet;
+			sourceTree = "<group>";
+		};
+		A17AEEE3F4E04F52B2CDD92D /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				B453C6CA89CC4E81271FCF4F /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		A795B9CEF6633E3754262F42 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				440F1C5D764A8B606F8C9B9B /* MainTabView.swift */,
+				6D41BEB03987B26C4BC97B02 /* Coach */,
+				A17AEEE3F4E04F52B2CDD92D /* Dashboard */,
+				9A7F23707B8153D8FA4E10F1 /* Diet */,
+				BA7327879BA4CAB283B550E5 /* Exercise */,
+				5EDB7DB8229D05015CF95A04 /* Goal */,
+				C5BC67A1131AD0BF6B8E64C0 /* Health */,
+				6B0FAB542866E37BCD7E8853 /* Onboarding */,
+				3643496F58406048B98463C7 /* Prediction */,
+				DFBB9A15F074E38659045536 /* Profile */,
+				2723B66DBA708A8B55E259AD /* Settings */,
+				E8626D7F7701DC0DA951E201 /* Weight */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B5914F2FC7582D3723BAAD16 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				025887EEB0C00F83DE2BE39C /* Extensions.swift */,
+				FBEA985025CDDBB527044BE3 /* HapticManager.swift */,
+				6FEFD883DA96ACFBB6DEAD04 /* KeychainHelper.swift */,
+				DC1628F5C64C8F84E506DCE1 /* Theme.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		BA7327879BA4CAB283B550E5 /* Exercise */ = {
+			isa = PBXGroup;
+			children = (
+				515353D8AD0A84FDA65EEAEB /* AddExerciseSheet.swift */,
+				F64CD681D7796B15BDD03775 /* ExerciseListView.swift */,
+			);
+			path = Exercise;
+			sourceTree = "<group>";
+		};
+		BFAE93524B8DE725F78F34CE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F4F648959D7871B8B80FB043 /* FatLossApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C5BC67A1131AD0BF6B8E64C0 /* Health */ = {
+			isa = PBXGroup;
+			children = (
+				7BC8008A5EF58B5CED5C9F3C /* HealthDataView.swift */,
+			);
+			path = Health;
+			sourceTree = "<group>";
+		};
+		C95D7D06815E21C84F30448E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0F184CF8ECCC54130A86EE86 /* AIVoiceStyle.swift */,
+				10611996CFBA04C4C52DBF6F /* ChatMessage.swift */,
+				F60F367E92D302E615E6BA77 /* DietRecord.swift */,
+				658124C439EA19EF195B54D1 /* ExerciseRecord.swift */,
+				898F90C1E322CB3A992894E3 /* UserProfile.swift */,
+				04C08CAC8AE51BF2F5E5B392 /* WeightGoal.swift */,
+				9C8B1539E2176530AE2E15B0 /* WeightRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CEAFD4C703EE3A3FFA822932 /* FatLoss */ = {
+			isa = PBXGroup;
+			children = (
+				872A84A50329E36EFE3E9B56 /* Assets.xcassets */,
+				B7CA2DC124A0A93CE85DE845 /* FatLoss.entitlements */,
+				BFAE93524B8DE725F78F34CE /* App */,
+				927C84284137085AB06CD7A9 /* Components */,
+				C95D7D06815E21C84F30448E /* Models */,
+				0AE2C3EA49ED388A539E237F /* Services */,
+				B5914F2FC7582D3723BAAD16 /* Utils */,
+				A795B9CEF6633E3754262F42 /* Views */,
+			);
+			path = FatLoss;
+			sourceTree = "<group>";
+		};
+		DFBB9A15F074E38659045536 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				06F6BD4493E43EB062E4D1EF /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		E68903F6D4DB2345F17696FE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9BFCBA2FC4CA1285B2CB7D34 /* FatLoss.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E8626D7F7701DC0DA951E201 /* Weight */ = {
+			isa = PBXGroup;
+			children = (
+				B2D767D0919D7285190C0298 /* AddWeightSheet.swift */,
+				CB42C7DBBD86C3B84CFADADD /* WeightListView.swift */,
+			);
+			path = Weight;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5E5B8EB9D100F4152A303163 /* FatLoss */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7355A4D3EB36C4132666D97B /* Build configuration list for PBXNativeTarget "FatLoss" */;
+			buildPhases = (
+				4CA442C7F22EAF0AB4ABF241 /* Sources */,
+				9411A987A77372F90CEDBB6E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FatLoss;
+			packageProductDependencies = (
+			);
+			productName = FatLoss;
+			productReference = 9BFCBA2FC4CA1285B2CB7D34 /* FatLoss.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6563218FA4A2B49C4A39DB1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 86C8CD8775AF23B0ED9025EC /* Build configuration list for PBXProject "FatLoss" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3AD659CF3495A61EB084EEFD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E68903F6D4DB2345F17696FE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5E5B8EB9D100F4152A303163 /* FatLoss */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9411A987A77372F90CEDBB6E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2CAC7F86D4DD3AFBD53B6BB6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4CA442C7F22EAF0AB4ABF241 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D9DAD6C8D5EE30B0F5AFEB3 /* AICoachService.swift in Sources */,
+				AA53461FD6F22FE470ABCE77 /* AICoachView.swift in Sources */,
+				0042E9B37EECBC033FCE4882 /* AIVoiceCallView.swift in Sources */,
+				F99E92ACD1F4B389DFD33272 /* AIVoiceSettingsView.swift in Sources */,
+				57B2D813A1239F4986695880 /* AIVoiceStyle.swift in Sources */,
+				7429B45CE1567181A4F49959 /* AddDietSheet.swift in Sources */,
+				9A0CBCF131EBFA7DBCCA565D /* AddExerciseSheet.swift in Sources */,
+				C5660356B0A86A3A9D6390FD /* AddWeightSheet.swift in Sources */,
+				00549973571F8D15F001FD50 /* AudioInteractionService.swift in Sources */,
+				4E5F11BFEBADD6C262E28238 /* ChatMessage.swift in Sources */,
+				22F0F765679284623AE0DC40 /* DashboardView.swift in Sources */,
+				D6E3BF340AB8ACDC2B7B8FBF /* DataExportView.swift in Sources */,
+				FD5A1C03509C646F2A18AB57 /* DietListView.swift in Sources */,
+				758441F3EA98184046DAE895 /* DietRecord.swift in Sources */,
+				A307CADF0148ACBD48E660D5 /* ExerciseListView.swift in Sources */,
+				2B1AC1D8F5BDCBA685C9D315 /* ExerciseRecord.swift in Sources */,
+				EFC2F045738138102D231118 /* Extensions.swift in Sources */,
+				6F01E8321CBD889C937D8FAE /* FatLossApp.swift in Sources */,
+				F66C43EE2CF586629D0EC36C /* FoodDatabase.swift in Sources */,
+				94DA4F138063072D349B76EB /* FoodSearchView.swift in Sources */,
+				C5794F31C011D7618FC1755C /* GoalSettingView.swift in Sources */,
+				66D990142A4FC96273EFB7F5 /* HapticManager.swift in Sources */,
+				3A609830F064FA2B425A2EE4 /* HealthDataView.swift in Sources */,
+				0755B637BA605668F41A2280 /* HealthKitManager.swift in Sources */,
+				8C0D28DDCD6040ED05E9AA1E /* KeychainHelper.swift in Sources */,
+				E3376DE46CB4E90CEC5ADC12 /* MainTabView.swift in Sources */,
+				215B9D142F9A31D689EF4767 /* MetabolicEngine.swift in Sources */,
+				4591A6971EDF382E8D3FF4BE /* OnboardingView.swift in Sources */,
+				11AFA4F657EF14A896F3C2B9 /* PredictionEngine.swift in Sources */,
+				D8AC59246F87E242FF721E2B /* PredictionView.swift in Sources */,
+				6B31AB0596BD95D9CEA904E7 /* ProfileView.swift in Sources */,
+				FD36FF52C093479E825C2914 /* ReminderManager.swift in Sources */,
+				B14F27982741B9B3E46D83FE /* ReminderSettingsView.swift in Sources */,
+				F291A7A17AE2352B58A26DDE /* SharedComponents.swift in Sources */,
+				90A40EC7317EBE5802F9BC94 /* Theme.swift in Sources */,
+				257669124ED1CA998A1CEE08 /* UserProfile.swift in Sources */,
+				581230112A61E872F4E4E6CF /* WeightGoal.swift in Sources */,
+				576F6DA7AAC7376C9BE04384 /* WeightListView.swift in Sources */,
+				151680BF4526DAC01AEB66A8 /* WeightRecord.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		64728CCC9C04D7FF429BA63F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = N8N4TYQBSH;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AI 减脂";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "我们需要读取您的健康数据用于个性化代谢计算";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "我们需要写入健康数据以同步您的体重记录";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "我们需要麦克风权限来收听您的语音指令";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "我们需要语音识别权限，以便您可以直接通过说话与AI教练沟通";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wutong.fatloss.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		796B75802A40C17E2767445C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Debug;
+		};
+		9BBEC3D455CB012047BB2CCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = N8N4TYQBSH;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "AI 减脂";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "我们需要读取您的健康数据用于个性化代谢计算";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "我们需要写入健康数据以同步您的体重记录";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "我们需要麦克风权限来收听您的语音指令";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "我们需要语音识别权限，以便您可以直接通过说话与AI教练沟通";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wutong.fatloss.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C7ED48A0CB47A345ABBE5FC8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7355A4D3EB36C4132666D97B /* Build configuration list for PBXNativeTarget "FatLoss" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BBEC3D455CB012047BB2CCB /* Debug */,
+				64728CCC9C04D7FF429BA63F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		86C8CD8775AF23B0ED9025EC /* Build configuration list for PBXProject "FatLoss" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				796B75802A40C17E2767445C /* Debug */,
+				C7ED48A0CB47A345ABBE5FC8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6563218FA4A2B49C4A39DB1C /* Project object */;
+}
